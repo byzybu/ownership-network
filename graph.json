@@ -1,0 +1,163 @@
+[
+  {
+    "data": {
+      "id": "MACH_ENERGY_LIMITED",
+      "label": "Mach Energy Limited",
+      "type": "investor"
+    }
+  },
+  {
+    "data": {
+      "id": "CAPITAL_GROUP",
+      "label": "Capital Group",
+      "type": "investor"
+    }
+  },
+  {
+    "data": {
+      "id": "BLACKROCK_ASIA",
+      "label": "BlackRock Asia",
+      "type": "investor"
+    }
+  },
+  {
+    "data": {
+      "id": "HSBC_FUND",
+      "label": "HSBC Fund",
+      "type": "investor"
+    }
+  },
+  {
+    "data": {
+      "id": "VANGUARD_GROUP",
+      "label": "Vanguard Group",
+      "type": "investor"
+    }
+  },
+  {
+    "data": {
+      "id": "BUMI",
+      "label": "BUMI",
+      "type": "emiten"
+    }
+  },
+  {
+    "data": {
+      "id": "ADRO",
+      "label": "ADRO",
+      "type": "emiten"
+    }
+  },
+  {
+    "data": {
+      "id": "ANTM",
+      "label": "ANTM",
+      "type": "emiten"
+    }
+  },
+  {
+    "data": {
+      "id": "TLKM",
+      "label": "TLKM",
+      "type": "emiten"
+    }
+  },
+  {
+    "data": {
+      "source": "MACH_ENERGY_LIMITED",
+      "target": "BUMI",
+      "weight": 0.27
+    }
+  },
+  {
+    "data": {
+      "source": "CAPITAL_GROUP",
+      "target": "BUMI",
+      "weight": 0.14
+    }
+  },
+  {
+    "data": {
+      "source": "BLACKROCK_ASIA",
+      "target": "BUMI",
+      "weight": 0.1
+    }
+  },
+  {
+    "data": {
+      "source": "HSBC_FUND",
+      "target": "BUMI",
+      "weight": 0.49
+    }
+  },
+  {
+    "data": {
+      "source": "CAPITAL_GROUP",
+      "target": "ADRO",
+      "weight": 0.08
+    }
+  },
+  {
+    "data": {
+      "source": "MACH_ENERGY_LIMITED",
+      "target": "ADRO",
+      "weight": 0.13
+    }
+  },
+  {
+    "data": {
+      "source": "BLACKROCK_ASIA",
+      "target": "ADRO",
+      "weight": 0.21
+    }
+  },
+  {
+    "data": {
+      "source": "HSBC_FUND",
+      "target": "ADRO",
+      "weight": 0.58
+    }
+  },
+  {
+    "data": {
+      "source": "MACH_ENERGY_LIMITED",
+      "target": "ANTM",
+      "weight": 0.25
+    }
+  },
+  {
+    "data": {
+      "source": "HSBC_FUND",
+      "target": "ANTM",
+      "weight": 0.43
+    }
+  },
+  {
+    "data": {
+      "source": "BLACKROCK_ASIA",
+      "target": "ANTM",
+      "weight": 0.23
+    }
+  },
+  {
+    "data": {
+      "source": "VANGUARD_GROUP",
+      "target": "ANTM",
+      "weight": 0.09
+    }
+  },
+  {
+    "data": {
+      "source": "HSBC_FUND",
+      "target": "TLKM",
+      "weight": 0.36
+    }
+  },
+  {
+    "data": {
+      "source": "VANGUARD_GROUP",
+      "target": "TLKM",
+      "weight": 0.64
+    }
+  }
+]
